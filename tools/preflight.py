@@ -12,7 +12,9 @@ chk(not sh("git", "status", "--porcelain"), "git working tree clean (commit + pu
 chk(bool(sh("git", "rev-parse", "--abbrev-ref", "@{u}")) and not sh("git", "log", "@{u}..HEAD", "--oneline"), "all commits pushed (pre-registration timestamp is public)")
 pr = ROOT / "PROTOCOL.md"
 chk(pr.exists() and "Amendment 1" in pr.read_text(encoding="utf-8", errors="ignore"), "PROTOCOL.md contains Amendment 1")
-chk(pr.exists() and "addendum" in pr.read_text(encoding="utf-8", errors="ignore").lower(), "PROTOCOL.md contains the amendment addendum (3 seeds / 2 LSTM seeds / stride 2 / no Optuna)")
+add = ROOT / "PROTOCOL_amendment1_addendum.md"
+first = next((l.strip() for l in add.read_text(encoding="utf-8", errors="ignore").splitlines() if l.strip()), "") if add.exists() else ""
+chk(bool(first) and pr.exists() and first in pr.read_text(encoding="utf-8", errors="ignore"), "PROTOCOL.md contains the addendum text (first line of PROTOCOL_amendment1_addendum.md)")
 chk((ROOT / "results" / "test_lock.json").exists(), "results/test_lock.json exists")
 sw = ROOT / "results" / "stack_weights.json"
 if sw.exists():
