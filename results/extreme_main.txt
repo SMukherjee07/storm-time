@@ -37,3 +37,282 @@ eval rows 4,341 | train origins 213,244 (removed 14,577 touching the events)
   tcn ep03 train 0.1467  inner-val 0.2097  (37s)
   tcn ep04 train 0.1403  inner-val 0.2180  (38s)
   tcn ep05 train 0.1394  inner-val 0.2197  (35s)
+  tcn ep06 train 0.1340  inner-val 0.2121  (36s)
+  tcn ep07 train 0.1341  inner-val 0.2138  (34s)
+  tcn ep08 train 0.1279  inner-val 0.2153  (36s)
+  tcn ep09 train 0.1241  inner-val 0.2249  (41s)
+  tcn ep10 train 0.1204  inner-val 0.2185  (44s)
+  tcn ep11 train 0.1180  inner-val 0.2166  (37s)
+  tcn ep12 train 0.1151  inner-val 0.2216  (36s)
+  tcn ep13 train 0.1141  inner-val 0.2186  (38s)
+  tcn ep14 train 0.1135  inner-val 0.2187  (39s)
+  ude-oracle ep00 train 0.0971  inner-val 0.0931  (2s)
+  ude-oracle ep01 train 0.0941  inner-val 0.0915  (2s)
+  ude-oracle ep02 train 0.0933  inner-val 0.0893  (2s)
+  ude-oracle ep03 train 0.0909  inner-val 0.0876  (2s)
+  ude-oracle ep04 train 0.0891  inner-val 0.0874  (2s)
+  ude-oracle ep05 train 0.0884  inner-val 0.0866  (2s)
+  ude-oracle ep06 train 0.0883  inner-val 0.0864  (2s)
+  ude-oracle ep07 train 0.0888  inner-val 0.0861  (2s)
+  ude-oracle ep08 train 0.0880  inner-val 0.0856  (2s)
+  ude-oracle ep09 train 0.0882  inner-val 0.0856  (2s)
+  ude-oracle ep10 train 0.0883  inner-val 0.0852  (2s)
+  ude-oracle ep11 train 0.0878  inner-val 0.0853  (2s)
+  ude-oracle ep12 train 0.0879  inner-val 0.0851  (2s)
+  ude-oracle ep13 train 0.0888  inner-val 0.0851  (2s)
+  ude-oracle ep14 train 0.0879  inner-val 0.0848  (3s)
+  ude-oracle ep15 train 0.0863  inner-val 0.0848  (2s)
+  ude-oracle ep16 train 0.0879  inner-val 0.0847  (2s)
+  ude-oracle ep17 train 0.0872  inner-val 0.0846  (2s)
+  ude-oracle ep18 train 0.0880  inner-val 0.0846  (2s)
+  ude-oracle ep19 train 0.0864  inner-val 0.0845  (2s)
+  ude-oracle ep20 train 0.0878  inner-val 0.0846  (2s)
+  ude-oracle ep21 train 0.0864  inner-val 0.0844  (2s)
+  ude-oracle ep22 train 0.0867  inner-val 0.0844  (2s)
+  ude-oracle ep23 train 0.0854  inner-val 0.0844  (2s)
+  ude-oracle ep24 train 0.0868  inner-val 0.0844  (2s)
+  driver-pretrain ep0 val 0.0517
+  driver-pretrain ep1 val 0.0514
+  driver-pretrain ep2 val 0.0513
+  driver-pretrain ep3 val 0.0515
+  coupled ep00 train 0.1841  inner-val 0.1554  (24s)
+  coupled ep01 train 0.1541  inner-val 0.1544  (25s)
+  coupled ep02 train 0.1531  inner-val 0.1500  (23s)
+  coupled ep03 train 0.1447  inner-val 0.1499  (33s)
+  coupled ep04 train 0.1451  inner-val 0.1498  (36s)
+  coupled ep05 train 0.1436  inner-val 0.1490  (38s)
+  coupled ep06 train 0.1438  inner-val 0.1479  (36s)
+  coupled ep07 train 0.1397  inner-val 0.1479  (36s)
+  ude-oracle ep00 train 0.1011  inner-val 0.0524  (2s)
+  ude-oracle ep01 train 0.0990  inner-val 0.0517  (2s)
+  ude-oracle ep02 train 0.0940  inner-val 0.0512  (2s)
+  ude-oracle ep03 train 0.0926  inner-val 0.0502  (2s)
+  ude-oracle ep04 train 0.0924  inner-val 0.0507  (2s)
+  ude-oracle ep05 train 0.0922  inner-val 0.0504  (2s)
+  ude-oracle ep06 train 0.0929  inner-val 0.0514  (2s)
+  ude-oracle ep07 train 0.0912  inner-val 0.0500  (2s)
+  ude-oracle ep08 train 0.0921  inner-val 0.0499  (2s)
+  ude-oracle ep09 train 0.0924  inner-val 0.0497  (2s)
+  ude-oracle ep10 train 0.0918  inner-val 0.0494  (2s)
+  ude-oracle ep11 train 0.0913  inner-val 0.0498  (2s)
+  ude-oracle ep12 train 0.0903  inner-val 0.0502  (3s)
+  ude-oracle ep13 train 0.0903  inner-val 0.0496  (2s)
+  ude-oracle ep14 train 0.0901  inner-val 0.0494  (2s)
+  ude-oracle ep15 train 0.0906  inner-val 0.0498  (2s)
+  ude-oracle ep16 train 0.0913  inner-val 0.0496  (2s)
+  ude-oracle ep17 train 0.0901  inner-val 0.0500  (2s)
+  ude-oracle ep18 train 0.0891  inner-val 0.0493  (2s)
+  ude-oracle ep19 train 0.0899  inner-val 0.0496  (2s)
+  ude-oracle ep20 train 0.0906  inner-val 0.0494  (2s)
+  ude-oracle ep21 train 0.0905  inner-val 0.0496  (2s)
+  ude-oracle ep22 train 0.0896  inner-val 0.0494  (2s)
+  ude-oracle ep23 train 0.0895  inner-val 0.0494  (2s)
+  ude-oracle ep24 train 0.0912  inner-val 0.0494  (2s)
+  driver-pretrain ep0 val 0.0390
+  driver-pretrain ep1 val 0.0384
+  driver-pretrain ep2 val 0.0385
+  driver-pretrain ep3 val 0.0384
+  coupled ep00 train 0.1852  inner-val 0.0813  (34s)
+  coupled ep01 train 0.1619  inner-val 0.0793  (33s)
+  coupled ep02 train 0.1544  inner-val 0.0775  (33s)
+  coupled ep03 train 0.1496  inner-val 0.0768  (34s)
+  coupled ep04 train 0.1487  inner-val 0.0791  (34s)
+  coupled ep05 train 0.1473  inner-val 0.0781  (33s)
+  coupled ep06 train 0.1459  inner-val 0.0779  (32s)
+  coupled ep07 train 0.1444  inner-val 0.0777  (33s)
+  ude-oracle ep00 train 0.0928  inner-val 0.1305  (2s)
+  ude-oracle ep01 train 0.0909  inner-val 0.1270  (2s)
+  ude-oracle ep02 train 0.0889  inner-val 0.1303  (2s)
+  ude-oracle ep03 train 0.0868  inner-val 0.1247  (2s)
+  ude-oracle ep04 train 0.0861  inner-val 0.1227  (2s)
+  ude-oracle ep05 train 0.0871  inner-val 0.1296  (2s)
+  ude-oracle ep06 train 0.0851  inner-val 0.1225  (2s)
+  ude-oracle ep07 train 0.0854  inner-val 0.1236  (2s)
+  ude-oracle ep08 train 0.0861  inner-val 0.1238  (2s)
+  ude-oracle ep09 train 0.0850  inner-val 0.1234  (2s)
+  ude-oracle ep10 train 0.0859  inner-val 0.1231  (2s)
+  ude-oracle ep11 train 0.0847  inner-val 0.1224  (2s)
+  ude-oracle ep12 train 0.0847  inner-val 0.1231  (2s)
+  ude-oracle ep13 train 0.0858  inner-val 0.1256  (3s)
+  ude-oracle ep14 train 0.0850  inner-val 0.1228  (2s)
+  ude-oracle ep15 train 0.0852  inner-val 0.1231  (2s)
+  ude-oracle ep16 train 0.0842  inner-val 0.1228  (2s)
+  ude-oracle ep17 train 0.0842  inner-val 0.1247  (2s)
+  ude-oracle ep18 train 0.0848  inner-val 0.1218  (2s)
+  ude-oracle ep19 train 0.0856  inner-val 0.1228  (2s)
+  ude-oracle ep20 train 0.0833  inner-val 0.1230  (2s)
+  ude-oracle ep21 train 0.0849  inner-val 0.1229  (2s)
+  ude-oracle ep22 train 0.0832  inner-val 0.1231  (2s)
+  ude-oracle ep23 train 0.0853  inner-val 0.1231  (2s)
+  ude-oracle ep24 train 0.0858  inner-val 0.1229  (2s)
+  driver-pretrain ep0 val 0.0661
+  driver-pretrain ep1 val 0.0661
+  driver-pretrain ep2 val 0.0657
+  driver-pretrain ep3 val 0.0660
+  coupled ep00 train 0.1714  inner-val 0.2228  (31s)
+  coupled ep01 train 0.1491  inner-val 0.2255  (31s)
+  coupled ep02 train 0.1441  inner-val 0.2213  (33s)
+  coupled ep03 train 0.1391  inner-val 0.2220  (32s)
+  coupled ep04 train 0.1394  inner-val 0.2230  (32s)
+  coupled ep05 train 0.1393  inner-val 0.2202  (32s)
+  coupled ep06 train 0.1334  inner-val 0.2206  (33s)
+  coupled ep07 train 0.1349  inner-val 0.2206  (32s)
+  ude-oracle ep00 train 0.0936  inner-val 0.0832  (3s)
+  ude-oracle ep01 train 0.0839  inner-val 0.0771  (3s)
+  ude-oracle ep02 train 0.0825  inner-val 0.0758  (2s)
+  ude-oracle ep03 train 0.0800  inner-val 0.0741  (2s)
+  ude-oracle ep04 train 0.0790  inner-val 0.0739  (2s)
+  ude-oracle ep05 train 0.0779  inner-val 0.0732  (3s)
+  ude-oracle ep06 train 0.0779  inner-val 0.0722  (3s)
+  ude-oracle ep07 train 0.0781  inner-val 0.0726  (2s)
+  ude-oracle ep08 train 0.0770  inner-val 0.0710  (2s)
+  ude-oracle ep09 train 0.0769  inner-val 0.0716  (2s)
+  ude-oracle ep10 train 0.0768  inner-val 0.0709  (3s)
+  ude-oracle ep11 train 0.0763  inner-val 0.0711  (2s)
+  ude-oracle ep12 train 0.0761  inner-val 0.0710  (2s)
+  ude-oracle ep13 train 0.0770  inner-val 0.0700  (2s)
+  ude-oracle ep14 train 0.0762  inner-val 0.0701  (2s)
+  ude-oracle ep15 train 0.0751  inner-val 0.0699  (2s)
+  ude-oracle ep16 train 0.0758  inner-val 0.0699  (2s)
+  ude-oracle ep17 train 0.0749  inner-val 0.0692  (2s)
+  ude-oracle ep18 train 0.0756  inner-val 0.0693  (2s)
+  ude-oracle ep19 train 0.0742  inner-val 0.0695  (2s)
+  ude-oracle ep20 train 0.0756  inner-val 0.0690  (2s)
+  ude-oracle ep21 train 0.0739  inner-val 0.0690  (2s)
+  ude-oracle ep22 train 0.0744  inner-val 0.0690  (2s)
+  ude-oracle ep23 train 0.0733  inner-val 0.0690  (2s)
+  ude-oracle ep24 train 0.0744  inner-val 0.0690  (2s)
+  driver-pretrain ep0 val 0.0517
+  driver-pretrain ep1 val 0.0514
+  driver-pretrain ep2 val 0.0513
+  driver-pretrain ep3 val 0.0515
+  coupled ep00 train 0.1721  inner-val 0.1505  (28s)
+  coupled ep01 train 0.1532  inner-val 0.1506  (29s)
+  coupled ep02 train 0.1528  inner-val 0.1461  (30s)
+  coupled ep03 train 0.1447  inner-val 0.1472  (29s)
+  coupled ep04 train 0.1455  inner-val 0.1472  (34s)
+  coupled ep05 train 0.1441  inner-val 0.1464  (32s)
+  coupled ep06 train 0.1443  inner-val 0.1454  (24s)
+  coupled ep07 train 0.1402  inner-val 0.1454  (24s)
+  ude-oracle ep00 train 0.0974  inner-val 0.0457  (2s)
+  ude-oracle ep01 train 0.0883  inner-val 0.0431  (2s)
+  ude-oracle ep02 train 0.0830  inner-val 0.0424  (2s)
+  ude-oracle ep03 train 0.0819  inner-val 0.0419  (2s)
+  ude-oracle ep04 train 0.0815  inner-val 0.0418  (2s)
+  ude-oracle ep05 train 0.0812  inner-val 0.0413  (2s)
+  ude-oracle ep06 train 0.0814  inner-val 0.0419  (2s)
+  ude-oracle ep07 train 0.0796  inner-val 0.0409  (2s)
+  ude-oracle ep08 train 0.0806  inner-val 0.0407  (2s)
+  ude-oracle ep09 train 0.0805  inner-val 0.0408  (2s)
+  ude-oracle ep10 train 0.0797  inner-val 0.0406  (2s)
+  ude-oracle ep11 train 0.0795  inner-val 0.0404  (2s)
+  ude-oracle ep12 train 0.0785  inner-val 0.0406  (2s)
+  ude-oracle ep13 train 0.0778  inner-val 0.0403  (2s)
+  ude-oracle ep14 train 0.0777  inner-val 0.0399  (2s)
+  ude-oracle ep15 train 0.0781  inner-val 0.0405  (2s)
+  ude-oracle ep16 train 0.0784  inner-val 0.0406  (2s)
+  ude-oracle ep17 train 0.0777  inner-val 0.0408  (2s)
+  ude-oracle ep18 train 0.0764  inner-val 0.0403  (2s)
+  ude-oracle ep19 train 0.0774  inner-val 0.0403  (2s)
+  ude-oracle ep20 train 0.0778  inner-val 0.0400  (2s)
+  ude-oracle ep21 train 0.0772  inner-val 0.0403  (2s)
+  ude-oracle ep22 train 0.0764  inner-val 0.0401  (2s)
+  ude-oracle ep23 train 0.0763  inner-val 0.0400  (2s)
+  ude-oracle ep24 train 0.0777  inner-val 0.0400  (2s)
+  driver-pretrain ep0 val 0.0390
+  driver-pretrain ep1 val 0.0384
+  driver-pretrain ep2 val 0.0385
+  driver-pretrain ep3 val 0.0384
+  coupled ep00 train 0.1758  inner-val 0.0768  (25s)
+  coupled ep01 train 0.1609  inner-val 0.0756  (26s)
+  coupled ep02 train 0.1541  inner-val 0.0740  (27s)
+  coupled ep03 train 0.1502  inner-val 0.0733  (27s)
+  coupled ep04 train 0.1490  inner-val 0.0763  (29s)
+  coupled ep05 train 0.1473  inner-val 0.0753  (28s)
+  coupled ep06 train 0.1459  inner-val 0.0751  (28s)
+  coupled ep07 train 0.1448  inner-val 0.0751  (27s)
+  ude-oracle ep00 train 0.0895  inner-val 0.1176  (2s)
+  ude-oracle ep01 train 0.0813  inner-val 0.1071  (2s)
+  ude-oracle ep02 train 0.0784  inner-val 0.1071  (2s)
+  ude-oracle ep03 train 0.0766  inner-val 0.1039  (2s)
+  ude-oracle ep04 train 0.0759  inner-val 0.1047  (2s)
+  ude-oracle ep05 train 0.0768  inner-val 0.1050  (2s)
+  ude-oracle ep06 train 0.0744  inner-val 0.1048  (2s)
+  ude-oracle ep07 train 0.0744  inner-val 0.1019  (2s)
+  ude-oracle ep08 train 0.0757  inner-val 0.1042  (2s)
+  ude-oracle ep09 train 0.0743  inner-val 0.1042  (2s)
+  ude-oracle ep10 train 0.0744  inner-val 0.1020  (2s)
+  ude-oracle ep11 train 0.0735  inner-val 0.1025  (2s)
+  ude-oracle ep12 train 0.0732  inner-val 0.1044  (2s)
+  ude-oracle ep13 train 0.0741  inner-val 0.1033  (2s)
+  ude-oracle ep14 train 0.0732  inner-val 0.1020  (2s)
+  ude-oracle ep15 train 0.0735  inner-val 0.1018  (2s)
+  ude-oracle ep16 train 0.0727  inner-val 0.1013  (2s)
+  ude-oracle ep17 train 0.0725  inner-val 0.1029  (2s)
+  ude-oracle ep18 train 0.0728  inner-val 0.1008  (2s)
+  ude-oracle ep19 train 0.0734  inner-val 0.1012  (2s)
+  ude-oracle ep20 train 0.0715  inner-val 0.1018  (2s)
+  ude-oracle ep21 train 0.0726  inner-val 0.1013  (2s)
+  ude-oracle ep22 train 0.0710  inner-val 0.1016  (2s)
+  ude-oracle ep23 train 0.0728  inner-val 0.1016  (2s)
+  ude-oracle ep24 train 0.0736  inner-val 0.1014  (2s)
+  driver-pretrain ep0 val 0.0661
+  driver-pretrain ep1 val 0.0661
+  driver-pretrain ep2 val 0.0657
+  driver-pretrain ep3 val 0.0660
+  coupled ep00 train 0.1606  inner-val 0.2180  (27s)
+  coupled ep01 train 0.1477  inner-val 0.2205  (28s)
+  coupled ep02 train 0.1432  inner-val 0.2186  (28s)
+  coupled ep03 train 0.1386  inner-val 0.2174  (26s)
+  coupled ep04 train 0.1392  inner-val 0.2200  (26s)
+  coupled ep05 train 0.1390  inner-val 0.2171  (26s)
+  coupled ep06 train 0.1331  inner-val 0.2176  (26s)
+  coupled ep07 train 0.1345  inner-val 0.2176  (26s)
+
+Held-out-extreme RMSE (nT); 'deep' = targets <= -100 nT; 32 events, 4,341 origins
+                        all_h1  all_h3  all_h6  all_h12  deep_h1  deep_h3  deep_h6  deep_h12
+model                                                                                      
+persistence             12.38   27.61   42.59    59.56    23.12    57.04    91.12    126.26
+tcn                      9.29   22.19   34.18    48.38    17.11    45.61    74.07    107.14
+ude:ude_oracle           9.20   16.01   19.57    22.63    17.62    32.18    39.58     44.86
+ude:ude_frozen           9.88   23.61   37.47    57.50    18.36    47.53    80.08    124.43
+ude:ude_damped           9.90   23.91   38.42    57.07    18.40    48.60    82.75    125.10
+ude:ude_zero            10.16   25.35   40.59    57.90    18.97    52.11    87.60    127.26
+ude:coupled              9.73   22.81   35.34    49.14    18.05    47.16    77.06    109.53
+ude_hybrid:ude_oracle    8.25   15.02   18.65    21.51    16.03    30.62    38.66     44.54
+ude_hybrid:ude_frozen    8.97   22.10   35.42    55.25    16.49    44.28    75.77    119.80
+ude_hybrid:ude_damped    9.04   22.59   36.40    54.88    16.67    45.92    78.71    121.05
+ude_hybrid:ude_zero     10.25   26.11   40.96    57.81    19.66    54.54    89.02    127.66
+ude_hybrid:coupled       8.97   22.64   34.96    48.68    16.59    46.97    76.27    108.55
+
+Median peak-depth error (forecast min - observed min, nT; negative = under-forecast depth) at h=3,6,12:
+  persistence              [0.0, 0.0, 0.0]
+  tcn                      [7.9, 28.8, 53.6]
+  ude:ude_oracle           [26.5, 46.7, 52.8]
+  ude:ude_frozen           [15.0, 1.9, -2.0]
+  ude:ude_damped           [31.1, 56.3, 95.9]
+  ude:ude_zero             [31.3, 54.5, 94.1]
+  ude:coupled              [38.8, 66.3, 98.9]
+  ude_hybrid:ude_oracle    [31.3, 48.7, 50.8]
+  ude_hybrid:ude_frozen    [16.0, 8.4, -0.5]
+  ude_hybrid:ude_damped    [30.9, 52.5, 85.3]
+  ude_hybrid:ude_zero      [37.5, 62.2, 104.3]
+  ude_hybrid:coupled       [39.2, 65.8, 95.8]
+
+H2: RMSE(black box) - RMSE(physics-coupled) on deep targets [95% event-cluster CI]
+  tcn - ude:coupled: h3: -1.5 [-3.2,+0.2]  h6: -3.0 [-5.5,+0.2]  h12: -2.4 [-6.0,+1.7]
+  tcn - ude_hybrid:coupled: h3: -1.4 [-2.6,+0.1]  h6: -2.2 [-4.2,+0.3]  h12: -1.4 [-4.8,+2.2]
+
+Extrapolation penalty = RMSE(held-out extremes) - RMSE(blocked-CV OOF), same rows (deep targets), rows matched: 4,341/4,341
+  persistence            {'h3': '57.0 vs 57.0 (+0.0)', 'h6': '91.1 vs 91.1 (+0.0)', 'h12': '126.3 vs 126.3 (+0.0)'}
+  tcn                    {'h3': '45.6 vs 41.9 (+3.7)', 'h6': '74.1 vs 67.8 (+6.3)', 'h12': '107.1 vs 103.5 (+3.7)'}
+  ude:ude_oracle         {'h3': '32.2 vs 32.8 (-0.6)', 'h6': '39.6 vs 41.2 (-1.7)', 'h12': '44.9 vs 46.8 (-1.9)'}
+  ude:ude_frozen         {'h3': '47.5 vs 49.9 (-2.3)', 'h6': '80.1 vs 87.0 (-6.9)', 'h12': '124.4 vs 135.1 (-10.7)'}
+  ude:ude_damped         {'h3': '48.6 vs 47.4 (+1.2)', 'h6': '82.8 vs 80.4 (+2.3)', 'h12': '125.1 vs 123.4 (+1.7)'}
+  ude:coupled            {'h3': '47.2 vs 40.7 (+6.4)', 'h6': '77.1 vs 66.7 (+10.4)', 'h12': '109.5 vs 101.9 (+7.6)'}
+  ude_hybrid:ude_oracle  {'h3': '30.6 vs 29.8 (+0.8)', 'h6': '38.7 vs 38.4 (+0.2)', 'h12': '44.5 vs 44.7 (-0.2)'}
+  ude_hybrid:ude_frozen  {'h3': '44.3 vs 46.6 (-2.3)', 'h6': '75.8 vs 83.3 (-7.5)', 'h12': '119.8 vs 131.9 (-12.1)'}
+  ude_hybrid:ude_damped  {'h3': '45.9 vs 44.4 (+1.6)', 'h6': '78.7 vs 76.7 (+2.0)', 'h12': '121.0 vs 119.9 (+1.1)'}
+  ude_hybrid:coupled     {'h3': '47.0 vs 40.3 (+6.7)', 'h6': '76.3 vs 66.6 (+9.7)', 'h12': '108.6 vs 102.5 (+6.0)'}
+
+saved results/extreme_holdout.{npz,csv,json}

@@ -33,3 +33,31 @@ Only hours that are not yet in a storm are scored, so persistence has no skill b
 Coverage is on target overall and within each predicted-storm class, but it falls short for hours that turn out to be storms, because every model tends to forecast storms too shallow and the interval is centred on that forecast. We report this limitation rather than hide it.
 
 ![A 6-hour-ahead forecast with its conformal interval through the deepest development storm](figures/conformal_storm_h6.png)
+
+## Held-out test, 2021-2025 (single run)
+
+{{table:results/site_tables/test_p1.csv}}
+
+Primary endpoint 1 (storm-hour RMSE, stack minus persistence, negative is better; brackets are 95% month-cluster intervals): h=3: -7.8 nT [-9.2, -6.4]; h=6: -12.1 nT [-14.3, -10.2]; h=12: -15.2 nT [-18.9, -12.1].
+
+{{table:results/site_tables/test_p2.csv}}
+
+Primary endpoint 2: true skill statistic (hit rate minus false-alarm rate) for hours at or below -100 nT, 6 hours ahead. Hourly exceedance scores mostly reward storms already in progress, so the onset table below is the stricter test.
+
+{{table:results/site_tables/test_onset.csv}}
+
+Deepest hour in the test period: -406 nT; deepest hour in the development pool: -422 nT. No test storm exceeded the deepest training storm, so the test does not probe extrapolation.
+
+Label-version check (storm RMSE at 6 h): 2021-22: persistence 37.5, stack 22.6 nT (n=16,932); 2023-25: persistence 46.9, stack 35.0 nT (n=25,488). Test labels are provisional Kyoto values and may be revised.
+
+{{table:results/site_tables/test_conformal.csv}}
+
+![Four-class confusion matrices on the 2021-2025 test period, 6 h ahead](figures/test_confusion_h6.png)
+
+![Four-class confusion matrices on the 2021-2025 test period, 12 h ahead](figures/test_confusion_h12.png)
+
+## Extrapolation to unseen extreme storms
+
+{{table:results/site_tables/extreme.csv}}
+
+All events at or below -150 nT (plus a 72-hour margin) were removed from training; models were then scored on exactly those events. 'deep' columns score hours at or below -100 nT.

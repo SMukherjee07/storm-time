@@ -1,0 +1,7 @@
+,all_h1,all_h3,all_h6,all_h12,deep_h1,deep_h3,deep_h6,deep_h12
+persistence,12.4,27.6,42.6,59.6,23.1,57.0,91.1,126.3
+ude_lintail:ude_oracle,9.2,16.0,19.6,22.6,17.6,32.2,39.6,44.9
+ude_lintail:ude_frozen,9.9,23.6,37.5,57.5,18.4,47.5,80.1,124.4
+ude_lintail:ude_damped,9.9,23.9,38.4,57.1,18.4,48.6,82.8,125.1
+ude_lintail:ude_zero,10.2,25.4,40.6,57.9,19.0,52.1,87.6,127.3
+ude_lintail:coupled,9.7,22.8,35.3,49.1,18.0,47.2,77.1,109.5
