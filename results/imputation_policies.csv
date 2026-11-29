@@ -1,0 +1,4 @@
+policy,complete_all_hours,complete_storm_hours,complete_quiet_hours,n_storm_hours
+mask only,0.9757,0.982,0.9754,8755
+ffill<=3h,0.981,0.9858,0.9806,8755
+ffill<=6h,0.9841,0.9882,0.9836,8755

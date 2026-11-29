@@ -6,3 +6,8 @@ __pycache__/
 data/synthetic/
 .DS_Store
 data/raw/*.dat
+.venv/
+.venv/
+results/cv/**/*.npz
+results/dryrun/
+results/test/part_*.npz

@@ -1,0 +1,23 @@
+stack inputs: ['lstm:lstm', 'mlp:mlp', 'tcn:tcn', 'ude:coupled', 'ude_hybrid:coupled', 'persistence']
+                  rmse_h1  rmse_h3  rmse_h6  rmse_h12  storm_h1  storm_h3  storm_h6  storm_h12
+model                                                                                         
+persistence         4.234    8.725   12.191    15.910    11.305    26.250    40.495     56.130
+ude:coupled         3.602    7.347    9.943    12.869     8.512    19.391    29.442     43.684
+avg_learned         3.408    7.163    9.691    12.538     7.901    19.303    29.849     44.178
+stack_unweighted    3.333    7.105    9.640    12.501     7.578    19.051    30.020     44.666
+stack               3.346    7.197    9.998    13.080     7.552    18.627    28.531     41.861
+
+RMSE(best single) - RMSE(stack)  [95% month-cluster CI]  (best single = ude:coupled); positive => stack better
+  h= 1: all +0.256 [+0.231,+0.284]   storm +0.959 [+0.742,+1.171]
+  h= 3: all +0.150 [+0.120,+0.185]   storm +0.765 [+0.483,+1.052]
+  h= 6: all -0.055 [-0.122,+0.011]   storm +0.911 [+0.418,+1.371]
+  h=12: all -0.211 [-0.309,-0.114]   storm +1.822 [+1.221,+2.369]
+
+mean stack weights (storm-weighted NNLS):
+      lstm:lstm  mlp:mlp  tcn:tcn  ude:coupled  ude_hybrid:coupled  persistence
+h=1        0.25      0.0     0.23         0.00                0.53          0.0
+h=3        0.13      0.0     0.25         0.01                0.65          0.0
+h=6        0.14      0.0     0.22         0.21                0.52          0.0
+h=12       0.22      0.0     0.23         0.33                0.38          0.0
+
+saved results/stack_weights.json (final weights fit on all dev OOF; used for the one-shot test) and stack_summary.csv

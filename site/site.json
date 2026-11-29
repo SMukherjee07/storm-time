@@ -1,0 +1,6 @@
+{"title": "Storm-Time: physics-structured neural forecasting of geomagnetic storms",
+ "subtitle": "CSCI 5122 neural networks class project - Samanwita Mukherjee",
+ "links": {"Code (GitHub)": "https://github.com/SMukherjee07/storm-time",
+           "Cleaning code (notebook 02)": "https://github.com/SMukherjee07/storm-time/blob/main/notebooks/02_clean_eda.ipynb",
+           "Raw data (NASA OMNI2 hourly)": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/",
+           "Cleaned data (omni_hourly_clean.parquet)": "https://github.com/SMukherjee07/storm-time/tree/main/data/clean"}}

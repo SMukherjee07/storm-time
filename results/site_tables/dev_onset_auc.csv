@@ -1,0 +1,7 @@
+,"AUC, onset <= -50 nT within 3 h","AUC, onset <= -50 nT within 6 h","AUC, onset <= -50 nT within 12 h"
+LSTM,0.964,0.937,0.888
+MLP,0.945,0.917,0.866
+stack,0.966,0.943,0.898
+TCN,0.965,0.938,0.893
+physics (coupled),0.963,0.94,0.891
+physics+residual (coupled),0.964,0.94,0.89

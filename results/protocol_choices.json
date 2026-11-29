@@ -1,0 +1,10 @@
+{
+ "extreme_threshold": -150,
+ "train_event_counts": {
+  "-100": 105,
+  "-150": 31,
+  "-250": 9
+ },
+ "rule": "Dst<=thr, merge gap <24h, buffer +/-72h",
+ "locked_before_model_results": true
+}

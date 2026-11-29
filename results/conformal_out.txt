@@ -1,0 +1,9 @@
+gamma selected on dev OOF: 0.005 (mean |class coverage - 0.90| = 0.0028)
+
+target coverage 0.90; cov [95% CI] / mean width (nT)
+h= 1: all: 0.900 [0.898,0.901] w=9.6 | storm: 0.880 [0.872,0.888] w=20.9 | pred_class0: 0.900 [0.898,0.901] w=8.7 | pred_class2: 0.899 [0.889,0.909] w=19.1 | pred_class3: 0.892 [0.865,0.914] w=37.5
+h= 3: all: 0.900 [0.898,0.901] w=20.4 | storm: 0.841 [0.829,0.851] w=43.1 | pred_class0: 0.900 [0.898,0.901] w=18.4 | pred_class2: 0.898 [0.888,0.908] w=42.2 | pred_class3: 0.892 [0.862,0.921] w=75.7
+h= 6: all: 0.900 [0.898,0.902] w=27.9 | storm: 0.801 [0.783,0.818] w=61.4 | pred_class0: 0.900 [0.898,0.902] w=24.7 | pred_class2: 0.898 [0.889,0.909] w=61.2 | pred_class3: 0.894 [0.853,0.932] w=121.1
+h=12: all: 0.900 [0.898,0.902] w=36.0 | storm: 0.686 [0.655,0.715] w=72.2 | pred_class0: 0.900 [0.898,0.902] w=31.4 | pred_class2: 0.900 [0.887,0.911] w=82.1 | pred_class3: 0.885 [0.818,0.946] w=153.8
+
+saved results/conformal_oof.json, results/conformal_state.json, figures/conformal_storm_h6.png

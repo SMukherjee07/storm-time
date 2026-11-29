@@ -1,0 +1,167 @@
+
+=== ONSET (origins with Dst>-50) | exact | n_origins=210,223; observed events per h: {3: 2236, 6: 3215, 12: 4446}
+TSS
+h                      3      6      12
+model                                  
+lstm:lstm           0.201  0.189  0.110
+mlp:mlp             0.078  0.109  0.082
+persistence         0.000  0.000  0.000
+stack               0.289  0.307  0.224
+tcn:tcn             0.202  0.190  0.112
+ude:coupled         0.232  0.238  0.169
+ude_hybrid:coupled  0.246  0.236  0.165
+POD
+h                      3      6      12
+model                                  
+lstm:lstm           0.202  0.192  0.113
+mlp:mlp             0.079  0.111  0.086
+persistence         0.000  0.000  0.000
+stack               0.291  0.313  0.234
+tcn:tcn             0.203  0.192  0.114
+ude:coupled         0.234  0.242  0.175
+ude_hybrid:coupled  0.248  0.240  0.171
+FAR
+h                      3      6      12
+model                                  
+lstm:lstm           0.410  0.473  0.552
+mlp:mlp             0.471  0.544  0.634
+persistence           NaN    NaN    NaN
+stack               0.451  0.554  0.661
+tcn:tcn             0.391  0.448  0.523
+ude:coupled         0.419  0.500  0.613
+ude_hybrid:coupled  0.424  0.505  0.596
+stack TSS [95% CI]: {3: '0.289 [0.267,0.309]', 6: '0.307 [0.282,0.331]', 12: '0.224 [0.203,0.249]'}
+
+=== ONSET (origins with Dst>-50) | window | n_origins=210,223; observed events per h: {3: 2923, 6: 5177, 12: 8995}
+TSS
+h                      3      6      12
+model                                  
+lstm:lstm           0.195  0.172  0.128
+mlp:mlp             0.068  0.092  0.082
+persistence         0.000  0.000  0.000
+stack               0.287  0.292  0.249
+tcn:tcn             0.210  0.181  0.136
+ude:coupled         0.230  0.228  0.183
+ude_hybrid:coupled  0.251  0.232  0.185
+POD
+h                      3      6      12
+model                                  
+lstm:lstm           0.196  0.173  0.131
+mlp:mlp             0.069  0.093  0.085
+persistence         0.000  0.000  0.000
+stack               0.289  0.296  0.256
+tcn:tcn             0.211  0.183  0.139
+ude:coupled         0.232  0.230  0.187
+ude_hybrid:coupled  0.252  0.234  0.189
+FAR
+h                      3      6      12
+model                                  
+lstm:lstm           0.293  0.307  0.303
+mlp:mlp             0.395  0.393  0.381
+persistence           NaN    NaN    NaN
+stack               0.308  0.348  0.368
+tcn:tcn             0.263  0.277  0.275
+ude:coupled         0.281  0.303  0.328
+ude_hybrid:coupled  0.292  0.302  0.308
+stack TSS [95% CI]: {3: '0.287 [0.267,0.308]', 6: '0.292 [0.273,0.311]', 12: '0.249 [0.232,0.266]'}
+
+=== ONSET (origins with Dst>-100) | exact | n_origins=217,487; observed events per h: {3: 339, 6: 535, 12: 802}
+TSS
+h                      3      6      12
+model                                  
+lstm:lstm           0.271  0.181  0.063
+mlp:mlp             0.068  0.071  0.030
+persistence         0.000  0.000  0.000
+stack               0.386  0.291  0.107
+tcn:tcn             0.277  0.177  0.045
+ude:coupled         0.298  0.183  0.055
+ude_hybrid:coupled  0.312  0.200  0.053
+POD
+h                      3      6      12
+model                                  
+lstm:lstm           0.271  0.181  0.064
+mlp:mlp             0.068  0.071  0.030
+persistence         0.000  0.000  0.000
+stack               0.386  0.292  0.107
+tcn:tcn             0.277  0.178  0.045
+ude:coupled         0.298  0.183  0.055
+ude_hybrid:coupled  0.313  0.200  0.054
+FAR
+h                      3      6      12
+model                                  
+lstm:lstm           0.319  0.455  0.595
+mlp:mlp             0.477  0.500  0.647
+persistence           NaN    NaN    NaN
+stack               0.382  0.466  0.568
+tcn:tcn             0.293  0.444  0.538
+ude:coupled         0.327  0.406  0.527
+ude_hybrid:coupled  0.350  0.395  0.500
+stack TSS [95% CI]: {3: '0.386 [0.327,0.442]', 6: '0.291 [0.240,0.344]', 12: '0.107 [0.071,0.140]'}
+
+=== ONSET (origins with Dst>-100) | window | n_origins=217,487; observed events per h: {3: 417, 6: 775, 12: 1454}
+TSS
+h                      3      6      12
+model                                  
+lstm:lstm           0.276  0.202  0.123
+mlp:mlp             0.067  0.064  0.038
+persistence         0.000  0.000  0.000
+stack               0.367  0.285  0.177
+tcn:tcn             0.297  0.209  0.128
+ude:coupled         0.292  0.206  0.121
+ude_hybrid:coupled  0.309  0.220  0.126
+POD
+h                      3      6      12
+model                                  
+lstm:lstm           0.276  0.203  0.124
+mlp:mlp             0.067  0.065  0.038
+persistence         0.000  0.000  0.000
+stack               0.367  0.285  0.177
+tcn:tcn             0.297  0.209  0.128
+ude:coupled         0.293  0.206  0.121
+ude_hybrid:coupled  0.309  0.221  0.126
+FAR
+h                      3      6      12
+model                                  
+lstm:lstm           0.238  0.293  0.323
+mlp:mlp             0.364  0.390  0.509
+persistence           NaN    NaN    NaN
+stack               0.298  0.334  0.347
+tcn:tcn             0.239  0.302  0.303
+ude:coupled         0.233  0.266  0.285
+ude_hybrid:coupled  0.267  0.269  0.282
+stack TSS [95% CI]: {3: '0.367 [0.306,0.433]', 6: '0.285 [0.235,0.348]', 12: '0.177 [0.145,0.216]'}
+
+=== PEAK depth/timing (origins not in storm, storm within next 12 h) ===
+ thr              model lead_to_peak  n_origins  n_events  depth_bias  depth_MAE  depth_MAE_lo  depth_MAE_hi  timing_MAE_h  timing_lo  timing_hi
+ -50        persistence        1-3 h       1431       421       18.08      18.08         16.90         19.32          1.18       1.15       1.20
+ -50        persistence        4-6 h       1905       487       35.07      35.07         32.76         37.85          4.02       4.01       4.04
+ -50        persistence       7-12 h       5659       521       52.05      52.05         49.08         55.16          9.05       9.01       9.10
+ -50              stack        1-3 h       1431       421        6.36       9.45          8.93         10.04          4.20       3.95       4.45
+ -50              stack        4-6 h       1905       487       18.06      20.47         19.13         22.21          4.30       4.15       4.44
+ -50              stack       7-12 h       5659       521       35.58      36.98         34.30         39.21          3.20       3.05       3.38
+ -50            tcn:tcn        1-3 h       1431       421       10.84      11.92         11.33         12.62          2.16       1.99       2.32
+ -50            tcn:tcn        4-6 h       1905       487       22.74      24.03         22.62         25.53          3.73       3.61       3.83
+ -50            tcn:tcn       7-12 h       5659       521       39.37      40.26         37.76         42.94          4.42       4.23       4.63
+ -50        ude:coupled        1-3 h       1431       421        8.96      10.70         10.17         11.26          3.02       2.82       3.20
+ -50        ude:coupled        4-6 h       1905       487       21.19      22.51         20.85         24.12          4.02       3.86       4.14
+ -50        ude:coupled       7-12 h       5659       521       38.31      39.15         36.23         41.81          4.03       3.85       4.20
+ -50 ude_hybrid:coupled        1-3 h       1431       421        8.72      10.47          9.98         11.00          2.85       2.65       3.05
+ -50 ude_hybrid:coupled        4-6 h       1905       487       21.35      22.71         21.27         24.15          4.02       3.87       4.14
+ -50 ude_hybrid:coupled       7-12 h       5659       521       38.73      39.51         36.86         42.30          4.19       4.01       4.37
+-100        persistence        1-3 h        177        76       38.12      38.12         30.78         45.73          1.22       1.15       1.30
+-100        persistence        4-6 h        291        96       77.99      77.99         68.45         89.42          4.04       4.01       4.08
+-100        persistence       7-12 h        986       108      107.97     107.97         97.20        121.50          9.15       9.06       9.25
+-100              stack        1-3 h        177        76       13.60      19.10         15.83         22.38          2.21       1.86       2.57
+-100              stack        4-6 h        291        96       45.20      47.27         41.72         54.51          2.66       2.27       3.08
+-100              stack       7-12 h        986       108       83.29      83.62         72.96         95.61          3.75       3.31       4.24
+-100            tcn:tcn        1-3 h        177        76       21.04      22.42         18.22         26.51          1.64       1.38       1.92
+-100            tcn:tcn        4-6 h        291        96       50.92      52.18         45.02         59.44          3.04       2.72       3.37
+-100            tcn:tcn       7-12 h        986       108       87.78      87.85         77.77         98.86          4.77       4.30       5.22
+-100        ude:coupled        1-3 h        177        76       18.05      21.49         17.72         25.31          1.79       1.46       2.10
+-100        ude:coupled        4-6 h        291        96       51.57      52.64         45.45         59.76          2.88       2.56       3.23
+-100        ude:coupled       7-12 h        986       108       87.08      87.27         77.95         97.36          4.47       4.02       4.99
+-100 ude_hybrid:coupled        1-3 h        177        76       16.73      20.32         16.64         24.53          1.76       1.44       2.07
+-100 ude_hybrid:coupled        4-6 h        291        96       50.91      51.81         44.58         59.53          2.95       2.61       3.33
+-100 ude_hybrid:coupled       7-12 h        986       108       87.73      87.85         78.40         99.13          4.47       4.08       4.92
+
+saved results/onset_metrics.csv, results/peak_metrics.csv

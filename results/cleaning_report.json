@@ -1,0 +1,92 @@
+{
+ "rows": 279642,
+ "start": "1995-01-01 00:00:00",
+ "end": "2026-11-25 17:00:00",
+ "label_tiers": {
+  "final": 227928,
+  "provisional": 50376,
+  "quicklook": 1104,
+  "unknown": 234
+ },
+ "flags_not_removed": {
+  "flag_speed_range": 0,
+  "flag_density_range": 0,
+  "flag_b_avg_range": 0,
+  "flag_bz_gsm_range": 0,
+  "flag_pressure_range": 0
+ },
+ "imputation_default": "ffill<=3h, causal, masks + age columns",
+ "policies": {
+  "complete_all_hours": {
+   "mask only": 0.9757,
+   "ffill<=3h": 0.981,
+   "ffill<=6h": 0.9841
+  },
+  "complete_storm_hours": {
+   "mask only": 0.982,
+   "ffill<=3h": 0.9858,
+   "ffill<=6h": 0.9882
+  },
+  "complete_quiet_hours": {
+   "mask only": 0.9754,
+   "ffill<=3h": 0.9806,
+   "ffill<=6h": 0.9836
+  },
+  "n_storm_hours": {
+   "mask only": 8755,
+   "ffill<=3h": 8755,
+   "ffill<=6h": 8755
+  }
+ },
+ "columns": [
+  "imf_sc",
+  "plasma_sc",
+  "n_imf",
+  "n_plasma",
+  "b_avg",
+  "bx_gse",
+  "by_gsm",
+  "bz_gsm",
+  "temp",
+  "density",
+  "speed",
+  "pressure",
+  "e_field",
+  "beta",
+  "mach_alfven",
+  "kp10",
+  "ap",
+  "ae",
+  "al",
+  "au",
+  "f107",
+  "sunspot",
+  "dst",
+  "t_avail",
+  "label_version",
+  "flag_speed_range",
+  "flag_density_range",
+  "flag_b_avg_range",
+  "flag_bz_gsm_range",
+  "flag_pressure_range",
+  "b_avg_miss",
+  "b_avg_age",
+  "by_gsm_miss",
+  "by_gsm_age",
+  "bz_gsm_miss",
+  "bz_gsm_age",
+  "density_miss",
+  "density_age",
+  "speed_miss",
+  "speed_age",
+  "pressure_miss",
+  "pressure_age",
+  "temp_miss",
+  "temp_age",
+  "vbs",
+  "clock_angle",
+  "newell",
+  "sqrt_p",
+  "dst_star"
+ ]
+}

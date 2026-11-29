@@ -1,0 +1,6 @@
+
+### A1.10 Implementation notes and deviations (2026-11-27, after notebooks 04/04b/04c)
+- **Added baselines:** zero-driver (pure recovery; no future driving) alongside frozen and damped-persistence. GC is reported against **both** frozen and zero-driver references, since frozen is a straw man at h >= 6.
+- **Physics-model structure fixed from 04c** (not tuned on any hold-out): learned driver kernel over lags -3..+1 (M1 beat M0 by 9.6% MSE, CI excludes 0), learnable quiet-time offset (M1 delta = +5.7 nT [4.6, 6.9]). State-dependent tau(D*) is **not** in the core model (M3 gain 0.1%, a2 CI includes 0) and is an ablation only. The 04c second-timescale effect (phi2, +5.7% MSE) is handled by the optional neural residual head (`--resid`), not by a second reservoir.
+- **Deviations (compute-driven):** 3 seeds (MLP/TCN/UDE) and 2 seeds (LSTM) instead of 5; LSTM/TCN/driver use 48-step (stride-2) histories; 60k random training samples per epoch; no Optuna on LSTM (fixed config). Each is logged here; the paper reports them.
+- **Known limitations:** forecast-mode pressure is frozen at the origin; the coupled model fine-tunes only the driver forecaster (physics frozen); the 04c kernel coefficients are conditional on D*_t and are not an impulse response (simulate the fitted model for that).

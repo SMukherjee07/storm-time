@@ -1,0 +1,13 @@
+{
+  "hashes": {
+    "dst": "c2ab412bd0ce38b3cb519ae1404161456332760df7c228634f06de898a8cbd26",
+    "vbs": "c32d1f4499db1e684be3b13132536843c6f8d16ced31a076fc33b24338e1bcd5",
+    "dst_star": "7c221bc8d3bdd55239c451b2c620a7a96f6793ce09c80f1adb7b30fab851d561",
+    "n": 51714
+  },
+  "span": [
+    "2021-01-01 00:00:00",
+    "2026-11-25 17:00:00"
+  ],
+  "note": "rows >= 2021-01-01 are LOCKED (test 2021-25, extra 2026); hashed only, never inspected"
+}

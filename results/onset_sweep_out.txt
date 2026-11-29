@@ -1,0 +1,38 @@
+
+AUC (thr -50) h=3/6/12 and TSS_max:
+h                      3      6      12
+model                                  
+lstm:lstm           0.964  0.937  0.888
+mlp:mlp             0.945  0.917  0.866
+stack               0.966  0.943  0.898
+tcn:tcn             0.965  0.938  0.893
+ude:coupled         0.963  0.940  0.891
+ude_hybrid:coupled  0.964  0.940  0.890
+h                      3      6      12
+model                                  
+lstm:lstm           0.826  0.744  0.632
+mlp:mlp             0.770  0.700  0.596
+stack               0.835  0.763  0.655
+tcn:tcn             0.826  0.743  0.638
+ude:coupled         0.824  0.753  0.647
+ude_hybrid:coupled  0.829  0.749  0.642
+
+AUC (thr -100) h=3/6/12 and TSS_max:
+h                      3      6      12
+model                                  
+lstm:lstm           0.981  0.959  0.906
+mlp:mlp             0.972  0.939  0.883
+stack               0.983  0.963  0.915
+tcn:tcn             0.983  0.961  0.911
+ude:coupled         0.984  0.961  0.909
+ude_hybrid:coupled  0.983  0.960  0.908
+h                      3      6      12
+model                                  
+lstm:lstm           0.895  0.799  0.654
+mlp:mlp             0.870  0.747  0.614
+stack               0.901  0.809  0.673
+tcn:tcn             0.899  0.808  0.674
+ude:coupled         0.897  0.808  0.672
+ude_hybrid:coupled  0.893  0.803  0.663
+
+saved figures/onset_roc.png, results/onset_roc.csv
