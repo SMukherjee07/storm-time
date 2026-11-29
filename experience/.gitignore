@@ -1,0 +1,4 @@
+node_modules/
+.openai/
+.vite/
+__pycache__/

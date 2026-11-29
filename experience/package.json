@@ -1,0 +1,20 @@
+{
+  "name": "storm-time-experience",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "three": "^0.181.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "@fontsource/inter": "^5.2.8"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
