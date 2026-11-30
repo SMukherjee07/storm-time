@@ -96,3 +96,9 @@ Replace the existing experience folder with this one (keep a backup if you edite
 New: seven Earth-orbit chapters; persistent rubric navigation; solar-wind and nanotesla primer; Dst threshold slider; explicit research questions with evidence and open issues; model-specific three-stage animated walkthroughs and design rationale; metric translator; confusion-matrix explanation; and interactive real-world perspectives. Original Introduction and Conclusion reading panels remain intact.
 
 Validation: production build passed; desktop browser checks covered Earth chapters, reader return to orbit, LSTM step progression, and metric switching. WebGL is unavailable in the test browser, so the Canvas fallback was used. Mobile layout rules are included but not device-tested. Research outputs were not retrained or changed.
+
+## Evidence update
+
+Adds the supplied post-test TCN sensitivity study (18 comparisons), paired P1 test-error graphic, separate 2026 P1 evidence, qualified P2 interpretation, and a five-paragraph conclusion. No model was refit. Test contrasts, test onset AUC and completed extreme comparisons remain pending.
+
+This deployed website reads experience/src/chapters.json. Running tools/build_site.py updates the older site directory; it does not update this experience. GitHub Actions rebuilds experience on push.
