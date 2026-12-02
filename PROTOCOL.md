@@ -136,3 +136,9 @@ persistence; climatology; constant-τ Burton (train fit); OM2000 (constants veri
 - **Final refit:** each final model is refit on the full dev pool (1995-2020) with the same recipe as in cross-validation, including early stopping on two held-out inner years, instead of a fixed median best epoch. Model families whose frozen stack weight is below 0.001 (the MLP, as of this date) are not refit for the test.
 - **Exploratory, not pre-registered:** onset-conditioned scores, threshold-free ROC/AUC, peak depth and timing errors, and adaptive conformal intervals were designed after development results were seen.
 - **Test access control:** tools/evaluate_test.py is the only code path that loads 2021 and later. Its fit stage runs once and is logged in results/test_access_log.csv.
+
+## Addendum 3 (2026-12-01): post-test analyses
+- The one-shot test fit was run once and logged in results/test_access_log.csv; it has not been rerun.
+- Hyper-parameter variant runs (TCN, folds 0,2,4, seed 0: lr 5e-4, lr 5e-3, stride 1) were run AFTER the test fit. They are informational only, did not change any reported model, and are excluded from the stack.
+- Paired contrasts (RMSE, TSS, onset AUC, peak depth/timing) computed on test predictions were designed after seeing dev and test point estimates. They are post hoc and exploratory and are labelled as such wherever reported.
+- P1 and P2 and the Holm-corrected H1-H4 family remain as pre-registered. No pre-registered endpoint, split, or stack rule was changed.

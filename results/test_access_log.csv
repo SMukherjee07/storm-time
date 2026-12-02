@@ -1,3 +1,6 @@
 utc,event,git_sha,dirty,note
 2026-11-29T07:36:56+00:00,fit_start,51412648e2274139ef289c121d9f132334c6d340,True,
 2026-11-29T09:19:43+00:00,fit_complete,51412648e2274139ef289c121d9f132334c6d340,True,"tags=['lstm', 'tcn', 'ude', 'ude_hybrid']"
+2026-12-02T04:08:27+00:00,reanalysis,c62dbf2045fbccd87bc22c8c79c033271ec7b27c,True,test_contrasts.py (post-hoc paired contrasts on saved predictions)
+2026-12-02T04:09:46+00:00,reanalysis,c62dbf2045fbccd87bc22c8c79c033271ec7b27c,True,test_contrasts.py (post-hoc paired contrasts on saved predictions)
+2026-12-02T04:15:06+00:00,reanalysis,c62dbf2045fbccd87bc22c8c79c033271ec7b27c,True,test_contrasts.py (post-hoc paired contrasts on saved predictions)

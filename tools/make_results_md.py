@@ -23,6 +23,7 @@ if cv.exists():
     keep = [c for c in df.columns if c.startswith(("rmse_h", "storm_h"))]
     df = df[~df.index.str.endswith(("ude_oracle", "ude_zero", "ude_frozen"))][keep].copy(); df.index = [nice(i) for i in df.index]
     tab("dev_rmse.csv", df.round(2))
+    fig("Forecast error by lead time, development out-of-fold", "perf_dev_rmse.png")
     P("Storm columns score only hours where the observed Dst was at or below -50 nT. The oracle and frozen-driver physics variants are diagnostics and are left out of this table; they appear in the information-gap analysis.")
 gc = rd("gc_report.json")
 if gc:
@@ -71,6 +72,17 @@ if rep and "test_2021_25" in rep:
     if f.exists():
         t = pd.read_csv(f); t = t[(t.thr == -50) & (t.defn == "window")].pivot(index="model", columns="h", values="TSS").round(3); t.index = [nice(i) for i in t.index]
         tab("test_onset.csv", t)
+    f = RES / "test" / "contrasts.csv"
+    if f.exists():
+        t = pd.read_csv(f); t = t[t.subset == "storm"]
+        t["storm RMSE difference [95% CI]"] = t.apply(lambda x: f"{x.diff_nT:+.2f} [{x.lo:+.2f}, {x.hi:+.2f}]", axis=1)
+        t = t.pivot(index="contrast", columns="h", values="storm RMSE difference [95% CI]"); t.columns = [f"h={c}" for c in t.columns]
+        tab("test_contrasts.csv", t)
+        P("Paired differences in storm-hour error (nT; negative means the first model is better), from resampling whole calendar months. These comparisons were chosen after seeing the results and are exploratory.")
+    f = RES / "test" / "onset_roc_test.csv"
+    if f.exists():
+        t = pd.read_csv(f); t = t.assign(v=t.apply(lambda x: f"{x.AUC:.3f} [{x.AUC_lo:.3f}, {x.AUC_hi:.3f}]", axis=1)).pivot(index="model", columns="h", values="v"); t.index = [nice(i) for i in t.index]; t.columns = [f"AUC, onset <= -50 nT, h={c}" for c in t.columns]
+        tab("test_onset_auc.csv", t)
     if "stronger_than_training" in r:
         P(f"Deepest hour in the test period: {r['min_obs_dst']:.0f} nT; deepest hour in the development pool: {r['dev_min']:.0f} nT. " + ("Test storms exceeded anything in training." if r["stronger_than_training"] else "No test storm exceeded the deepest training storm, so the test does not probe extrapolation."))
     if r.get("label_sensitivity"):
@@ -78,8 +90,17 @@ if rep and "test_2021_25" in rep:
     if r.get("conformal"):
         t = pd.DataFrame({f"h={h}": {k: f"{v['cov']:.3f} [{v['lo']:.3f}, {v['hi']:.3f}]" for k, v in r["conformal"][str(h)].items() if k in ("all", "storm")} for h in (3, 6, 12)})
         tab("test_conformal.csv", t)
+    fig("Forecast error by lead time on the 2021-2025 test period", "perf_test_rmse.png")
     fig("Four-class confusion matrices on the 2021-2025 test period, 6 h ahead", "test_confusion_h6.png")
     fig("Four-class confusion matrices on the 2021-2025 test period, 12 h ahead", "test_confusion_h12.png")
+hp = RES / "hp_sensitivity.csv"
+if hp.exists():
+    P("## Hyperparameter sensitivity (TCN, three folds, one seed)")
+    t = pd.read_csv(hp); t = t[t.h.isin((6, 12))]
+    t["diff vs baseline [95% CI]"] = t.apply(lambda x: f"{x['diff']:+.2f} [{x.diff_lo:+.2f}, {x.diff_hi:+.2f}]", axis=1)
+    t = t.pivot_table(index="variant", columns=["subset", "h"], values="diff vs baseline [95% CI]", aggfunc="first"); t.columns = [f"{a} RMSE, h={b}" for a, b in t.columns]
+    tab("hp_sensitivity_site.csv", t)
+    P("Each variant changes one setting of the TCN (learning rate or history resolution) and is compared with the baseline on the same folds and seed. Negative values mean the variant is better. These runs are a sensitivity check; they were not used to choose the final models.")
 ex = RES / "extreme_holdout.csv"
 if ex.exists():
     P("## Extrapolation to unseen extreme storms")

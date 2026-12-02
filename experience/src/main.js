@@ -1,3 +1,4 @@
+import {initContrasts} from './contrasts-update.js';
 import {initEvidenceUpdate} from './evidence-update.js';
 import {initLearning} from './learning.js';
 import '@fontsource/inter/latin-300.css';
@@ -36,4 +37,5 @@ initLearning({openReader,chapters,titles});
 syncScroll();
 
 initEvidenceUpdate();
+initContrasts();
 syncScroll();

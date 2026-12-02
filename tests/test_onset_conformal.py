@@ -90,3 +90,32 @@ def test_stack_pred_with_unfitted_zero_weight_family():
     P = {"tcn:tcn": np.ones((5, 12)), "persistence": np.zeros((5, 12))}
     sw = dict(names=["mlp:mlp", "tcn:tcn", "persistence"], weights_final_per_h=[[0.0, 0.7, 0.3]] * 12)
     assert np.allclose(E.stack_pred(P, sw), 0.7)
+
+
+def test_perf_fig_and_hp_compare(tmp_path):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("mpf", ROOT / "tools" / "make_perf_figs.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    idx, obs, d0, mid = fake(3000); rng = np.random.default_rng(0)
+    P = {"persistence": np.repeat(d0[:, None], 12, 1), "stack": obs + rng.normal(0, 5, obs.shape), "tcn:tcn": obs + rng.normal(0, 6, obs.shape)}
+    m.plot_rmse(P, obs, mid, tmp_path / "p.png", "t", oracle=obs + rng.normal(0, 3, obs.shape), B=20)
+    assert (tmp_path / "p.png").exists()
+    spec = importlib.util.spec_from_file_location("hp", ROOT / "tools" / "hp_sensitivity.py"); h = importlib.util.module_from_spec(spec); spec.loader.exec_module(h)
+    mk = lambda s: {f: dict(p=obs + np.random.default_rng(f).normal(0, s, obs.shape), obs=obs, mid=mid, idx=idx) for f in (0, 2)}
+    folds, rows = h.compare(mk(5.0), mk(8.0), B=20)
+    assert folds == [0, 2] and rows[(False, 6)][2] > 0 and rows[(False, 6)][3] > 0      # worse variant: positive diff, CI above 0
+
+
+def test_test_contrasts_script_runs(tmp_path, monkeypatch):
+    import importlib.util, json as js, os
+    from pathlib import Path as Pth
+    idx, obs, d0, mid = fake(6000); rng = np.random.default_rng(0)
+    (tmp_path / "results" / "test").mkdir(parents=True)
+    year = np.where(idx < 3000, 2021, 2023)
+    np.savez(tmp_path / "results" / "test" / "test_preds.npz", idx=idx, obs=obs, dst0=d0, mid=mid, year=year,
+             **{"p_tcn__tcn": obs + rng.normal(0, 6, obs.shape), "p_lstm__lstm": obs + rng.normal(0, 6, obs.shape), "p_ude__coupled": obs + rng.normal(0, 7, obs.shape), "p_ude_hybrid__coupled": obs + rng.normal(0, 7, obs.shape)})
+    (tmp_path / "results" / "stack_weights.json").write_text(js.dumps(dict(names=["tcn:tcn", "lstm:lstm", "ude:coupled", "ude_hybrid:coupled", "persistence"], weights_final_per_h=[[.3, .3, .2, .2, 0]] * 12)))
+    (tmp_path / "results" / "test" / "test_report.json").write_text(js.dumps({"test_2021_25": {"min_obs_dst": -200}}))
+    monkeypatch.setenv("STORM_ROOT", str(tmp_path))
+    spec = importlib.util.spec_from_file_location("tc", ROOT / "tools" / "test_contrasts.py"); mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    assert (tmp_path / "results" / "test" / "contrasts.csv").exists() and (tmp_path / "results" / "test" / "onset_roc_test.csv").exists()
